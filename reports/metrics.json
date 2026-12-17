@@ -1,0 +1,320 @@
+{
+  "tp": 20,
+  "fp": 2,
+  "tn": 10,
+  "fn": 1,
+  "precision": 0.9091,
+  "recall": 0.9524,
+  "false_positive_rate": 0.1667,
+  "f1": 0.9302,
+  "cases": [
+    {
+      "case": "C01",
+      "description": "Repeated Windows failures from one source",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-001"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C02",
+      "description": "Repeated SSH authentication failures",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-002"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C03",
+      "description": "One source targets several Windows users",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-003"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C04",
+      "description": "Unapproved local Windows account",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-004"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C05",
+      "description": "Unapproved Linux local account",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-005"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C06",
+      "description": "Unapproved local admin membership",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-006"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C07",
+      "description": "Unapproved sudo membership",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-007"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C08",
+      "description": "Unexpected encoded PowerShell invocation (fictional record)",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-008"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C09",
+      "description": "Office launches an unexpected shell",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-009"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C10",
+      "description": "Unexpected Windows audit clear event",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-010"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C11",
+      "description": "Unapproved scheduled task",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-011"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C12",
+      "description": "Unexpected service installation",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-012"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C13",
+      "description": "Unapproved registry autorun change",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-013"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C14",
+      "description": "Unexpected executable downloaded",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-014"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C15",
+      "description": "Unexpected connection on unusual port",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-015"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C16",
+      "description": "Unexpected PowerShell connection",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-016"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C17",
+      "description": "Unapproved sudo authentication attempt",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-017"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C18",
+      "description": "Unexpected identity file modification",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-018"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C19",
+      "description": "Unapproved audit policy change",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-019"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "C20",
+      "description": "Unexpected remote interactive login",
+      "expected_suspicious": true,
+      "result": "tp",
+      "detected_rules": [
+        "SOC-020"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "G01",
+      "description": "Slow suspicious login failures below window threshold (known blind spot)",
+      "expected_suspicious": true,
+      "result": "fn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N01",
+      "description": "Ordinary failed password and recovery",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N02",
+      "description": "Routine SSH activity",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N03",
+      "description": "Approved non-admin membership",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N04",
+      "description": "Interactive approved PowerShell",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N05",
+      "description": "Office opens a browser",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N06",
+      "description": "Routine web connections",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N07",
+      "description": "Document downloads",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N08",
+      "description": "Routine configuration changes",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N09",
+      "description": "Approved software deployment (expected false positive)",
+      "expected_suspicious": false,
+      "result": "fp",
+      "detected_rules": [
+        "SOC-012"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "N10",
+      "description": "Approved remote support (expected false positive)",
+      "expected_suspicious": false,
+      "result": "fp",
+      "detected_rules": [
+        "SOC-020"
+      ],
+      "missing_rules": []
+    },
+    {
+      "case": "N11",
+      "description": "Health-check login noise",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    },
+    {
+      "case": "N12",
+      "description": "Routine application process telemetry",
+      "expected_suspicious": false,
+      "result": "tn",
+      "detected_rules": [],
+      "missing_rules": []
+    }
+  ]
+}

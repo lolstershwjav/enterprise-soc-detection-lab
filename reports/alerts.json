@@ -1,0 +1,357 @@
+[
+  {
+    "rule_id": "SOC-001",
+    "title": "Windows repeated logon failures",
+    "severity": "medium",
+    "attack": [
+      "T1110.001"
+    ],
+    "timestamp": "2026-01-15T08:21:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_security",
+    "event_ids": [
+      "C01-01",
+      "C01-02",
+      "C01-03",
+      "C01-04",
+      "C01-05"
+    ],
+    "triage": "Check source IP, authentication history, account owner and nearby successful logons."
+  },
+  {
+    "rule_id": "SOC-002",
+    "title": "Linux repeated SSH failures",
+    "severity": "medium",
+    "attack": [
+      "T1110.001"
+    ],
+    "timestamp": "2026-01-15T08:41:00+00:00",
+    "host": "linux-lab-01",
+    "user": "lab-user",
+    "source": "linux_auth",
+    "event_ids": [
+      "C02-01",
+      "C02-02",
+      "C02-03",
+      "C02-04",
+      "C02-05"
+    ],
+    "triage": "Review SSH auth logs and firewall context; distinguish mistyped credentials from guessing."
+  },
+  {
+    "rule_id": "SOC-003",
+    "title": "Multi-account authentication failures",
+    "severity": "high",
+    "attack": [
+      "T1110.003"
+    ],
+    "timestamp": "2026-01-15T09:00:45+00:00",
+    "host": "win-lab-01",
+    "user": "lab-3",
+    "source": "windows_security",
+    "event_ids": [
+      "C03-01",
+      "C03-02",
+      "C03-03",
+      "C03-04"
+    ],
+    "triage": "Compare distinct accounts targeted, origin, and authorized scanner or monitoring activity."
+  },
+  {
+    "rule_id": "SOC-004",
+    "title": "Windows account created",
+    "severity": "medium",
+    "attack": [
+      "T1136.001"
+    ],
+    "timestamp": "2026-01-15T09:20:00+00:00",
+    "host": "win-lab-01",
+    "user": "new-local",
+    "source": "windows_security",
+    "event_ids": [
+      "C04-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-005",
+    "title": "Linux account created",
+    "severity": "medium",
+    "attack": [
+      "T1136.001"
+    ],
+    "timestamp": "2026-01-15T09:40:00+00:00",
+    "host": "linux-lab-01",
+    "user": "new-local",
+    "source": "linux_auth",
+    "event_ids": [
+      "C05-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-006",
+    "title": "Windows administrators membership changed",
+    "severity": "high",
+    "attack": [
+      "T1098"
+    ],
+    "timestamp": "2026-01-15T10:00:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_security",
+    "event_ids": [
+      "C06-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-007",
+    "title": "Linux privileged group membership changed",
+    "severity": "high",
+    "attack": [
+      "T1098"
+    ],
+    "timestamp": "2026-01-15T10:20:00+00:00",
+    "host": "linux-lab-01",
+    "user": "lab-user",
+    "source": "linux_auth",
+    "event_ids": [
+      "C07-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-008",
+    "title": "PowerShell encoded command indicator",
+    "severity": "high",
+    "attack": [
+      "T1059.001"
+    ],
+    "timestamp": "2026-01-15T10:40:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "sysmon",
+    "event_ids": [
+      "C08-01"
+    ],
+    "triage": "Inspect parent process, script logging and change ticket; encoded content is not inherently malicious."
+  },
+  {
+    "rule_id": "SOC-009",
+    "title": "Office child command interpreter",
+    "severity": "high",
+    "attack": [
+      "T1059"
+    ],
+    "timestamp": "2026-01-15T11:00:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "sysmon",
+    "event_ids": [
+      "C09-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-010",
+    "title": "Windows audit log cleared",
+    "severity": "high",
+    "attack": [
+      "T1070.001"
+    ],
+    "timestamp": "2026-01-15T11:20:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_security",
+    "event_ids": [
+      "C10-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-011",
+    "title": "Scheduled task created",
+    "severity": "medium",
+    "attack": [
+      "T1053.005"
+    ],
+    "timestamp": "2026-01-15T11:40:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_security",
+    "event_ids": [
+      "C11-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-012",
+    "title": "Windows service installed",
+    "severity": "medium",
+    "attack": [
+      "T1543.003"
+    ],
+    "timestamp": "2026-01-15T12:00:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_system",
+    "event_ids": [
+      "C12-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-013",
+    "title": "Registry Run key modification",
+    "severity": "high",
+    "attack": [
+      "T1547.001"
+    ],
+    "timestamp": "2026-01-15T12:20:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "sysmon",
+    "event_ids": [
+      "C13-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-014",
+    "title": "Executable created in user downloads",
+    "severity": "medium",
+    "attack": [],
+    "timestamp": "2026-01-15T12:40:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "sysmon",
+    "event_ids": [
+      "C14-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-015",
+    "title": "Connection to unusual destination port",
+    "severity": "low",
+    "attack": [],
+    "timestamp": "2026-01-15T13:00:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "sysmon",
+    "event_ids": [
+      "C15-01"
+    ],
+    "triage": "Check network ownership, endpoint process and baseline; a port alone is weak evidence."
+  },
+  {
+    "rule_id": "SOC-016",
+    "title": "PowerShell network connection",
+    "severity": "medium",
+    "attack": [
+      "T1059.001"
+    ],
+    "timestamp": "2026-01-15T13:20:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "sysmon",
+    "event_ids": [
+      "C16-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-017",
+    "title": "Linux sudo failure",
+    "severity": "medium",
+    "attack": [],
+    "timestamp": "2026-01-15T13:40:00+00:00",
+    "host": "linux-lab-01",
+    "user": "lab-user",
+    "source": "linux_auth",
+    "event_ids": [
+      "C17-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-018",
+    "title": "Critical Linux identity file changed",
+    "severity": "high",
+    "attack": [],
+    "timestamp": "2026-01-15T14:00:00+00:00",
+    "host": "linux-lab-01",
+    "user": "lab-user",
+    "source": "wazuh_fim",
+    "event_ids": [
+      "C18-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-019",
+    "title": "Windows audit policy changed",
+    "severity": "high",
+    "attack": [
+      "T1562.002"
+    ],
+    "timestamp": "2026-01-15T14:20:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_security",
+    "event_ids": [
+      "C19-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-020",
+    "title": "Windows remote interactive logon",
+    "severity": "low",
+    "attack": [
+      "T1021.001"
+    ],
+    "timestamp": "2026-01-15T14:40:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_security",
+    "event_ids": [
+      "C20-01"
+    ],
+    "triage": "Verify remote access is expected; correlate with source and MFA or gateway records."
+  },
+  {
+    "rule_id": "SOC-012",
+    "title": "Windows service installed",
+    "severity": "medium",
+    "attack": [
+      "T1543.003"
+    ],
+    "timestamp": "2026-01-15T17:40:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_system",
+    "event_ids": [
+      "N09-01"
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "rule_id": "SOC-020",
+    "title": "Windows remote interactive logon",
+    "severity": "low",
+    "attack": [
+      "T1021.001"
+    ],
+    "timestamp": "2026-01-15T18:00:00+00:00",
+    "host": "win-lab-01",
+    "user": "lab-user",
+    "source": "windows_security",
+    "event_ids": [
+      "N10-01"
+    ],
+    "triage": "Verify remote access is expected; correlate with source and MFA or gateway records."
+  }
+]

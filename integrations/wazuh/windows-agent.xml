@@ -1,0 +1,7 @@
+<!-- Merge these blocks only into an existing lab agent's ossec_config; not a full config. -->
+<ossec_config>
+  <localfile>
+    <location>Microsoft-Windows-Sysmon/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+</ossec_config>

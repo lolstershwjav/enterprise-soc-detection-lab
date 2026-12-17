@@ -1,0 +1,7 @@
+<!-- Example for Ubuntu systems using rsyslog /var/log/auth.log. Avoid duplicate collection. -->
+<ossec_config>
+  <localfile>
+    <location>/var/log/auth.log</location>
+    <log_format>syslog</log_format>
+  </localfile>
+</ossec_config>

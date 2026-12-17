@@ -1,0 +1,207 @@
+{
+  "C01": {
+    "description": "Repeated Windows failures from one source",
+    "expected_rules": [
+      "SOC-001"
+    ],
+    "suspicious": true
+  },
+  "C02": {
+    "description": "Repeated SSH authentication failures",
+    "expected_rules": [
+      "SOC-002"
+    ],
+    "suspicious": true
+  },
+  "C03": {
+    "description": "One source targets several Windows users",
+    "expected_rules": [
+      "SOC-003"
+    ],
+    "suspicious": true
+  },
+  "C04": {
+    "description": "Unapproved local Windows account",
+    "expected_rules": [
+      "SOC-004"
+    ],
+    "suspicious": true
+  },
+  "C05": {
+    "description": "Unapproved Linux local account",
+    "expected_rules": [
+      "SOC-005"
+    ],
+    "suspicious": true
+  },
+  "C06": {
+    "description": "Unapproved local admin membership",
+    "expected_rules": [
+      "SOC-006"
+    ],
+    "suspicious": true
+  },
+  "C07": {
+    "description": "Unapproved sudo membership",
+    "expected_rules": [
+      "SOC-007"
+    ],
+    "suspicious": true
+  },
+  "C08": {
+    "description": "Unexpected encoded PowerShell invocation (fictional record)",
+    "expected_rules": [
+      "SOC-008"
+    ],
+    "suspicious": true
+  },
+  "C09": {
+    "description": "Office launches an unexpected shell",
+    "expected_rules": [
+      "SOC-009"
+    ],
+    "suspicious": true
+  },
+  "C10": {
+    "description": "Unexpected Windows audit clear event",
+    "expected_rules": [
+      "SOC-010"
+    ],
+    "suspicious": true
+  },
+  "C11": {
+    "description": "Unapproved scheduled task",
+    "expected_rules": [
+      "SOC-011"
+    ],
+    "suspicious": true
+  },
+  "C12": {
+    "description": "Unexpected service installation",
+    "expected_rules": [
+      "SOC-012"
+    ],
+    "suspicious": true
+  },
+  "C13": {
+    "description": "Unapproved registry autorun change",
+    "expected_rules": [
+      "SOC-013"
+    ],
+    "suspicious": true
+  },
+  "C14": {
+    "description": "Unexpected executable downloaded",
+    "expected_rules": [
+      "SOC-014"
+    ],
+    "suspicious": true
+  },
+  "C15": {
+    "description": "Unexpected connection on unusual port",
+    "expected_rules": [
+      "SOC-015"
+    ],
+    "suspicious": true
+  },
+  "C16": {
+    "description": "Unexpected PowerShell connection",
+    "expected_rules": [
+      "SOC-016"
+    ],
+    "suspicious": true
+  },
+  "C17": {
+    "description": "Unapproved sudo authentication attempt",
+    "expected_rules": [
+      "SOC-017"
+    ],
+    "suspicious": true
+  },
+  "C18": {
+    "description": "Unexpected identity file modification",
+    "expected_rules": [
+      "SOC-018"
+    ],
+    "suspicious": true
+  },
+  "C19": {
+    "description": "Unapproved audit policy change",
+    "expected_rules": [
+      "SOC-019"
+    ],
+    "suspicious": true
+  },
+  "C20": {
+    "description": "Unexpected remote interactive login",
+    "expected_rules": [
+      "SOC-020"
+    ],
+    "suspicious": true
+  },
+  "G01": {
+    "description": "Slow suspicious login failures below window threshold (known blind spot)",
+    "expected_rules": [],
+    "suspicious": true
+  },
+  "N01": {
+    "description": "Ordinary failed password and recovery",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N02": {
+    "description": "Routine SSH activity",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N03": {
+    "description": "Approved non-admin membership",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N04": {
+    "description": "Interactive approved PowerShell",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N05": {
+    "description": "Office opens a browser",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N06": {
+    "description": "Routine web connections",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N07": {
+    "description": "Document downloads",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N08": {
+    "description": "Routine configuration changes",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N09": {
+    "description": "Approved software deployment (expected false positive)",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N10": {
+    "description": "Approved remote support (expected false positive)",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N11": {
+    "description": "Health-check login noise",
+    "expected_rules": [],
+    "suspicious": false
+  },
+  "N12": {
+    "description": "Routine application process telemetry",
+    "expected_rules": [],
+    "suspicious": false
+  }
+}

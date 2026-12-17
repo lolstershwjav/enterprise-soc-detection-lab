@@ -1,0 +1,6 @@
+{"id":"fictional-w01","timestamp":"2026-01-15T08:00:00+00:00","agent":{"name":"win-lab-01"},"data":{"win":{"system":{"channel":"Security","eventID":"4720"},"eventdata":{"targetUserName":"demo-local"}}}}
+{"id":"fictional-w02","timestamp":"2026-01-15T08:00:01+00:00","agent":{"name":"win-lab-01"},"data":{"win":{"system":{"channel":"Microsoft-Windows-Sysmon/Operational","eventID":"1"},"eventdata":{"image":"C:\\Windows\\System32\\cmd.exe","parentImage":"C:\\Office\\WINWORD.EXE","commandLine":"[fictional process]"}}}}
+{"id":"fictional-w03","timestamp":"2026-01-15T08:00:02+00:00","agent":{"name":"win-lab-01"},"data":{"win":{"system":{"channel":"Microsoft-Windows-Sysmon/Operational","eventID":"3"},"eventdata":{"image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","destinationPort":"443","destinationIp":"198.51.100.2"}}}}
+{"id":"fictional-l01","timestamp":"2026-01-15T08:00:03+00:00","agent":{"name":"linux-lab-01"},"full_log":"sshd[123]: Failed password for invalid user demo from 192.0.2.5 port 22 ssh2"}
+{"id":"fictional-l02","timestamp":"2026-01-15T08:00:04+00:00","agent":{"name":"linux-lab-01"},"syscheck":{"path":"/etc/sudoers","event":"modified"}}
+{"id":"fictional-unsupported","timestamp":"2026-01-15T08:00:05+00:00","agent":{"name":"linux-lab-01"},"full_log":"routine unsupported message"}

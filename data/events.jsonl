@@ -1,0 +1,126 @@
+{"case": "C01", "host": "win-lab-01", "id": "C01-01", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.12", "timestamp": "2026-01-15T08:20:00+00:00", "user": "lab-user"}
+{"case": "C01", "host": "win-lab-01", "id": "C01-02", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.12", "timestamp": "2026-01-15T08:20:15+00:00", "user": "lab-user"}
+{"case": "C01", "host": "win-lab-01", "id": "C01-03", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.12", "timestamp": "2026-01-15T08:20:30+00:00", "user": "lab-user"}
+{"case": "C01", "host": "win-lab-01", "id": "C01-04", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.12", "timestamp": "2026-01-15T08:20:45+00:00", "user": "lab-user"}
+{"case": "C01", "host": "win-lab-01", "id": "C01-05", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.12", "timestamp": "2026-01-15T08:21:00+00:00", "user": "lab-user"}
+{"case": "C01", "host": "win-lab-01", "id": "C01-06", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.12", "timestamp": "2026-01-15T08:21:15+00:00", "user": "lab-user"}
+{"case": "C02", "host": "linux-lab-01", "id": "C02-01", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.13", "timestamp": "2026-01-15T08:40:00+00:00", "user": "lab-user"}
+{"case": "C02", "host": "linux-lab-01", "id": "C02-02", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.13", "timestamp": "2026-01-15T08:40:15+00:00", "user": "lab-user"}
+{"case": "C02", "host": "linux-lab-01", "id": "C02-03", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.13", "timestamp": "2026-01-15T08:40:30+00:00", "user": "lab-user"}
+{"case": "C02", "host": "linux-lab-01", "id": "C02-04", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.13", "timestamp": "2026-01-15T08:40:45+00:00", "user": "lab-user"}
+{"case": "C02", "host": "linux-lab-01", "id": "C02-05", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.13", "timestamp": "2026-01-15T08:41:00+00:00", "user": "lab-user"}
+{"case": "C03", "host": "win-lab-01", "id": "C03-01", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.14", "timestamp": "2026-01-15T09:00:00+00:00", "user": "lab-0"}
+{"case": "C03", "host": "win-lab-01", "id": "C03-02", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.14", "timestamp": "2026-01-15T09:00:15+00:00", "user": "lab-1"}
+{"case": "C03", "host": "win-lab-01", "id": "C03-03", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.14", "timestamp": "2026-01-15T09:00:30+00:00", "user": "lab-2"}
+{"case": "C03", "host": "win-lab-01", "id": "C03-04", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.14", "timestamp": "2026-01-15T09:00:45+00:00", "user": "lab-3"}
+{"case": "C04", "host": "win-lab-01", "id": "C04-01", "kind": "account_created", "source": "windows_security", "timestamp": "2026-01-15T09:20:00+00:00", "user": "new-local"}
+{"case": "C05", "host": "linux-lab-01", "id": "C05-01", "kind": "account_created", "source": "linux_auth", "timestamp": "2026-01-15T09:40:00+00:00", "user": "new-local"}
+{"case": "C06", "group": "BUILTIN\\Administrators", "host": "win-lab-01", "id": "C06-01", "kind": "group_added", "source": "windows_security", "timestamp": "2026-01-15T10:00:00+00:00", "user": "lab-user"}
+{"case": "C07", "group": "sudo", "host": "linux-lab-01", "id": "C07-01", "kind": "group_added", "source": "linux_auth", "timestamp": "2026-01-15T10:20:00+00:00", "user": "lab-user"}
+{"case": "C08", "command": "powershell -EncodedCommand [REDACTED-FICTIONAL]", "host": "win-lab-01", "id": "C08-01", "image": "powershell.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T10:40:00+00:00", "user": "lab-user"}
+{"case": "C09", "command": "[fictional command]", "host": "win-lab-01", "id": "C09-01", "image": "cmd.exe", "kind": "process", "parent": "winword.exe", "source": "sysmon", "timestamp": "2026-01-15T11:00:00+00:00", "user": "lab-user"}
+{"case": "C10", "host": "win-lab-01", "id": "C10-01", "kind": "audit_log_cleared", "source": "windows_security", "timestamp": "2026-01-15T11:20:00+00:00", "user": "lab-user"}
+{"case": "C11", "host": "win-lab-01", "id": "C11-01", "kind": "task_created", "source": "windows_security", "target": "demo-task", "timestamp": "2026-01-15T11:40:00+00:00", "user": "lab-user"}
+{"case": "C12", "host": "win-lab-01", "id": "C12-01", "kind": "service_installed", "source": "windows_system", "target": "demo-service", "timestamp": "2026-01-15T12:00:00+00:00", "user": "lab-user"}
+{"case": "C13", "host": "win-lab-01", "id": "C13-01", "kind": "registry_set", "source": "sysmon", "target": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\Demo", "timestamp": "2026-01-15T12:20:00+00:00", "user": "lab-user"}
+{"case": "C14", "directory": "downloads", "extension": ".exe", "host": "win-lab-01", "id": "C14-01", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T12:40:00+00:00", "user": "lab-user"}
+{"case": "C15", "dest_ip": "198.51.100.10", "dest_port": 4444, "host": "win-lab-01", "id": "C15-01", "image": "demo.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T13:00:00+00:00", "user": "lab-user"}
+{"case": "C16", "dest_ip": "198.51.100.20", "dest_port": 443, "host": "win-lab-01", "id": "C16-01", "image": "pwsh.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T13:20:00+00:00", "user": "lab-user"}
+{"case": "C17", "host": "linux-lab-01", "id": "C17-01", "kind": "sudo_failure", "source": "linux_auth", "timestamp": "2026-01-15T13:40:00+00:00", "user": "lab-user"}
+{"case": "C18", "host": "linux-lab-01", "id": "C18-01", "kind": "file_changed", "source": "wazuh_fim", "target": "/etc/sudoers", "timestamp": "2026-01-15T14:00:00+00:00", "user": "lab-user"}
+{"case": "C19", "host": "win-lab-01", "id": "C19-01", "kind": "audit_policy_changed", "source": "windows_security", "timestamp": "2026-01-15T14:20:00+00:00", "user": "lab-user"}
+{"case": "C20", "host": "win-lab-01", "id": "C20-01", "kind": "auth_success", "logon_type": 10, "source": "windows_security", "src_ip": "203.0.113.22", "timestamp": "2026-01-15T14:40:00+00:00", "user": "lab-user"}
+{"case": "N01", "host": "win-lab-01", "id": "N01-01", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.10", "timestamp": "2026-01-15T15:00:00+00:00", "user": "lab-user"}
+{"case": "N01", "host": "win-lab-01", "id": "N01-02", "kind": "auth_success", "logon_type": 2, "source": "windows_security", "timestamp": "2026-01-15T15:00:15+00:00", "user": "lab-user"}
+{"case": "N02", "host": "linux-lab-01", "id": "N02-01", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.11", "timestamp": "2026-01-15T15:20:00+00:00", "user": "lab-user"}
+{"case": "N02", "host": "linux-lab-01", "id": "N02-02", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.11", "timestamp": "2026-01-15T15:20:15+00:00", "user": "lab-user"}
+{"case": "N02", "host": "linux-lab-01", "id": "N02-03", "kind": "auth_failure", "source": "linux_auth", "src_ip": "192.0.2.11", "timestamp": "2026-01-15T15:20:30+00:00", "user": "lab-user"}
+{"case": "N03", "group": "BUILTIN\\Users", "host": "win-lab-01", "id": "N03-01", "kind": "group_added", "source": "windows_security", "timestamp": "2026-01-15T15:40:00+00:00", "user": "lab-user"}
+{"case": "N03", "group": "developers", "host": "linux-lab-01", "id": "N03-02", "kind": "group_added", "source": "linux_auth", "timestamp": "2026-01-15T15:40:15+00:00", "user": "lab-user"}
+{"case": "N04", "command": "Get-Date", "host": "win-lab-01", "id": "N04-01", "image": "powershell.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T16:00:00+00:00", "user": "lab-user"}
+{"case": "N05", "host": "win-lab-01", "id": "N05-01", "image": "browser.exe", "kind": "process", "parent": "winword.exe", "source": "sysmon", "timestamp": "2026-01-15T16:20:00+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-01", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:40:00+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-02", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:40:15+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-03", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:40:30+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-04", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:40:45+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-05", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:41:00+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-06", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:41:15+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-07", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:41:30+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-08", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:41:45+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-09", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:42:00+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-10", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:42:15+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-11", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:42:30+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-12", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:42:45+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-13", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:43:00+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-14", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:43:15+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-15", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:43:30+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-16", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:43:45+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-17", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:44:00+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-18", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:44:15+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-19", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:44:30+00:00", "user": "lab-user"}
+{"case": "N06", "dest_port": 443, "host": "win-lab-01", "id": "N06-20", "image": "browser.exe", "kind": "network_connect", "source": "sysmon", "timestamp": "2026-01-15T16:44:45+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-01", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:00:00+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-02", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:00:15+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-03", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:00:30+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-04", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:00:45+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-05", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:01:00+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-06", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:01:15+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-07", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:01:30+00:00", "user": "lab-user"}
+{"case": "N07", "directory": "downloads", "extension": ".pdf", "host": "win-lab-01", "id": "N07-08", "kind": "file_created", "source": "sysmon", "timestamp": "2026-01-15T17:01:45+00:00", "user": "lab-user"}
+{"case": "N08", "host": "linux-lab-01", "id": "N08-01", "kind": "file_changed", "source": "wazuh_fim", "target": "/etc/demo.conf", "timestamp": "2026-01-15T17:20:00+00:00", "user": "lab-user"}
+{"case": "N08", "host": "win-lab-01", "id": "N08-02", "kind": "registry_set", "source": "sysmon", "target": "HKCU\\Software\\Demo", "timestamp": "2026-01-15T17:20:15+00:00", "user": "lab-user"}
+{"case": "N09", "host": "win-lab-01", "id": "N09-01", "kind": "service_installed", "source": "windows_system", "target": "approved-print-service", "timestamp": "2026-01-15T17:40:00+00:00", "user": "lab-user"}
+{"case": "N10", "host": "win-lab-01", "id": "N10-01", "kind": "auth_success", "logon_type": 10, "source": "windows_security", "src_ip": "203.0.113.25", "timestamp": "2026-01-15T18:00:00+00:00", "user": "lab-user"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-01", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:20:00+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-02", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:20:15+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-03", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:20:30+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-04", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:20:45+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-05", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:21:00+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-06", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:21:15+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-07", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:21:30+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-08", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:21:45+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-09", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:22:00+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-10", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:22:15+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-11", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:22:30+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-12", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:22:45+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-13", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:23:00+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-14", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:23:15+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-15", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:23:30+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-16", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:23:45+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-17", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:24:00+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-18", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:24:15+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-19", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:24:30+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-20", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:24:45+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-21", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:25:00+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-22", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:25:15+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-23", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:25:30+00:00", "user": "monitor"}
+{"case": "N11", "host": "win-lab-01", "id": "N11-24", "kind": "auth_success", "logon_type": 3, "source": "windows_security", "timestamp": "2026-01-15T18:25:45+00:00", "user": "monitor"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-01", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:40:00+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-02", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:40:15+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-03", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:40:30+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-04", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:40:45+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-05", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:41:00+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-06", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:41:15+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-07", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:41:30+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-08", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:41:45+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-09", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:42:00+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-10", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:42:15+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-11", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:42:30+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-12", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:42:45+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-13", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:43:00+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-14", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:43:15+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-15", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:43:30+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-16", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:43:45+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-17", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:44:00+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-18", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:44:15+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-19", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:44:30+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-20", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:44:45+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-21", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:45:00+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-22", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:45:15+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-23", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:45:30+00:00", "user": "lab-user"}
+{"case": "N12", "host": "win-lab-01", "id": "N12-24", "image": "editor.exe", "kind": "process", "parent": "explorer.exe", "source": "sysmon", "timestamp": "2026-01-15T18:45:45+00:00", "user": "lab-user"}
+{"case": "G01", "host": "win-lab-01", "id": "G01-01", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.49", "timestamp": "2026-01-15T19:00:00+00:00", "user": "lab-user"}
+{"case": "G01", "host": "win-lab-01", "id": "G01-02", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.49", "timestamp": "2026-01-15T19:06:00+00:00", "user": "lab-user"}
+{"case": "G01", "host": "win-lab-01", "id": "G01-03", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.49", "timestamp": "2026-01-15T19:12:00+00:00", "user": "lab-user"}
+{"case": "G01", "host": "win-lab-01", "id": "G01-04", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.49", "timestamp": "2026-01-15T19:18:00+00:00", "user": "lab-user"}
+{"case": "G01", "host": "win-lab-01", "id": "G01-05", "kind": "auth_failure", "source": "windows_security", "src_ip": "192.0.2.49", "timestamp": "2026-01-15T19:24:00+00:00", "user": "lab-user"}

@@ -1,0 +1,21 @@
+title: PowerShell EncodedCommand Indicator
+id: 6ea7e207-8a27-43ef-9622-c9ce2098ea6e
+status: experimental
+description: Candidate portable equivalent of SOC-008 for process creation.
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  image:
+    Image|endswith:
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  command:
+    CommandLine|contains: '-EncodedCommand'
+  condition: image and command
+falsepositives:
+  - Approved encoded scripts and administrative automation
+level: high
+tags:
+  - attack.execution
+  - attack.t1059.001

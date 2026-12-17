@@ -1,0 +1,25 @@
+title: Office Application Spawns Command Interpreter
+id: 87e04183-418e-43fa-889c-c82e8e0343bc
+status: experimental
+description: Candidate portable equivalent of SOC-009 for Sysmon process creation.
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  parent:
+    ParentImage|endswith:
+      - '\WINWORD.EXE'
+      - '\EXCEL.EXE'
+      - '\POWERPNT.EXE'
+  child:
+    Image|endswith:
+      - '\cmd.exe'
+      - '\powershell.exe'
+      - '\pwsh.exe'
+  condition: parent and child
+falsepositives:
+  - Approved office automation and add-ins
+level: high
+tags:
+  - attack.execution
+  - attack.t1059

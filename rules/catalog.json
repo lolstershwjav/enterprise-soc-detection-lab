@@ -1,0 +1,530 @@
+[
+  {
+    "id": "SOC-001",
+    "title": "Windows repeated logon failures",
+    "severity": "medium",
+    "attack": [
+      "T1110.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "auth_failure"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_security"
+      }
+    ],
+    "triage": "Check source IP, authentication history, account owner and nearby successful logons.",
+    "threshold": {
+      "count": 5,
+      "seconds": 300,
+      "group_by": [
+        "host",
+        "user",
+        "src_ip"
+      ]
+    }
+  },
+  {
+    "id": "SOC-002",
+    "title": "Linux repeated SSH failures",
+    "severity": "medium",
+    "attack": [
+      "T1110.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "auth_failure"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "linux_auth"
+      }
+    ],
+    "triage": "Review SSH auth logs and firewall context; distinguish mistyped credentials from guessing.",
+    "threshold": {
+      "count": 5,
+      "seconds": 300,
+      "group_by": [
+        "host",
+        "user",
+        "src_ip"
+      ]
+    }
+  },
+  {
+    "id": "SOC-003",
+    "title": "Multi-account authentication failures",
+    "severity": "high",
+    "attack": [
+      "T1110.003"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "auth_failure"
+      }
+    ],
+    "triage": "Compare distinct accounts targeted, origin, and authorized scanner or monitoring activity.",
+    "threshold": {
+      "count": 4,
+      "seconds": 300,
+      "group_by": [
+        "host",
+        "src_ip"
+      ],
+      "distinct": "user"
+    }
+  },
+  {
+    "id": "SOC-004",
+    "title": "Windows account created",
+    "severity": "medium",
+    "attack": [
+      "T1136.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "account_created"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_security"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-005",
+    "title": "Linux account created",
+    "severity": "medium",
+    "attack": [
+      "T1136.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "account_created"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "linux_auth"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-006",
+    "title": "Windows administrators membership changed",
+    "severity": "high",
+    "attack": [
+      "T1098"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "group_added"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_security"
+      },
+      {
+        "field": "group",
+        "op": "eq",
+        "value": "builtin\\administrators"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-007",
+    "title": "Linux privileged group membership changed",
+    "severity": "high",
+    "attack": [
+      "T1098"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "group_added"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "linux_auth"
+      },
+      {
+        "field": "group",
+        "op": "in",
+        "value": [
+          "sudo",
+          "wheel"
+        ]
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-008",
+    "title": "PowerShell encoded command indicator",
+    "severity": "high",
+    "attack": [
+      "T1059.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "process"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "sysmon"
+      },
+      {
+        "field": "image",
+        "op": "in",
+        "value": [
+          "powershell.exe",
+          "pwsh.exe"
+        ]
+      },
+      {
+        "field": "command",
+        "op": "contains",
+        "value": "-encodedcommand"
+      }
+    ],
+    "triage": "Inspect parent process, script logging and change ticket; encoded content is not inherently malicious."
+  },
+  {
+    "id": "SOC-009",
+    "title": "Office child command interpreter",
+    "severity": "high",
+    "attack": [
+      "T1059"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "process"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "sysmon"
+      },
+      {
+        "field": "parent",
+        "op": "in",
+        "value": [
+          "winword.exe",
+          "excel.exe",
+          "powerpnt.exe"
+        ]
+      },
+      {
+        "field": "image",
+        "op": "in",
+        "value": [
+          "cmd.exe",
+          "powershell.exe",
+          "pwsh.exe"
+        ]
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-010",
+    "title": "Windows audit log cleared",
+    "severity": "high",
+    "attack": [
+      "T1070.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "audit_log_cleared"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_security"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-011",
+    "title": "Scheduled task created",
+    "severity": "medium",
+    "attack": [
+      "T1053.005"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "task_created"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_security"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-012",
+    "title": "Windows service installed",
+    "severity": "medium",
+    "attack": [
+      "T1543.003"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "service_installed"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_system"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-013",
+    "title": "Registry Run key modification",
+    "severity": "high",
+    "attack": [
+      "T1547.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "registry_set"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "sysmon"
+      },
+      {
+        "field": "target",
+        "op": "contains",
+        "value": "\\currentversion\\run\\"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-014",
+    "title": "Executable created in user downloads",
+    "severity": "medium",
+    "attack": [],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "file_created"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "sysmon"
+      },
+      {
+        "field": "directory",
+        "op": "eq",
+        "value": "downloads"
+      },
+      {
+        "field": "extension",
+        "op": "in",
+        "value": [
+          ".exe",
+          ".dll",
+          ".msi"
+        ]
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-015",
+    "title": "Connection to unusual destination port",
+    "severity": "low",
+    "attack": [],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "network_connect"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "sysmon"
+      },
+      {
+        "field": "dest_port",
+        "op": "in",
+        "value": [
+          4444,
+          9001,
+          31337
+        ]
+      }
+    ],
+    "triage": "Check network ownership, endpoint process and baseline; a port alone is weak evidence."
+  },
+  {
+    "id": "SOC-016",
+    "title": "PowerShell network connection",
+    "severity": "medium",
+    "attack": [
+      "T1059.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "network_connect"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "sysmon"
+      },
+      {
+        "field": "image",
+        "op": "in",
+        "value": [
+          "powershell.exe",
+          "pwsh.exe"
+        ]
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-017",
+    "title": "Linux sudo failure",
+    "severity": "medium",
+    "attack": [],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "sudo_failure"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "linux_auth"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-018",
+    "title": "Critical Linux identity file changed",
+    "severity": "high",
+    "attack": [],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "file_changed"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "wazuh_fim"
+      },
+      {
+        "field": "target",
+        "op": "in",
+        "value": [
+          "/etc/passwd",
+          "/etc/shadow",
+          "/etc/sudoers"
+        ]
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-019",
+    "title": "Windows audit policy changed",
+    "severity": "high",
+    "attack": [
+      "T1562.002"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "audit_policy_changed"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_security"
+      }
+    ],
+    "triage": "Verify the event against approved changes and related host activity before escalation."
+  },
+  {
+    "id": "SOC-020",
+    "title": "Windows remote interactive logon",
+    "severity": "low",
+    "attack": [
+      "T1021.001"
+    ],
+    "where": [
+      {
+        "field": "kind",
+        "op": "eq",
+        "value": "auth_success"
+      },
+      {
+        "field": "source",
+        "op": "eq",
+        "value": "windows_security"
+      },
+      {
+        "field": "logon_type",
+        "op": "eq",
+        "value": 10
+      }
+    ],
+    "triage": "Verify remote access is expected; correlate with source and MFA or gateway records."
+  }
+]
